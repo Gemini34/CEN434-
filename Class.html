@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Java Script</title>
+  </head>
+  <body>
+    <p id="hii"></p>
+    <p id="me"></p>
+    <script>
+      var t = document.getElementById("hii");
+      var h = document.getElementById("me");
+      //Arithmetic Operators
+      let x = 5;
+      let y = 3;
+      let result = x + y;
+      console.log(result);
+
+      //Comparison Operators
+      console.log(x > y);
+
+      if (x > y) {
+        console.log("x is greater than y");
+        t.innerText = "Y is greater than X";
+      } else {
+        console.log("Y is greater than x");
+        t.innerText = "Y is greater than X";
+      }
+
+      alert("Leave me Alone");
+
+      let compute = function (x, y, comp) {
+        if (comp == "minus") {
+          return x - y;
+        } else if (comp == "plus") return x + y;
+        if ((comp = "times")) {
+          return x * y;
+        }
+      };
+      result = console.log(compute(2, 3, "minus"));
+      h.innerText = compute(2, 3, "minus").toString();
+
+      function factorial(n) {
+        h.innerText = "The factorial of " + n + " is ";
+        if (n <= 1) {
+          return 1;
+        }
+      }
+    </script>
+  </body>
+</html>
